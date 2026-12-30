@@ -10,6 +10,8 @@ one by one or all together at a shared table.
   <img src="docs/screens/en/grille.jpg" width="640" alt="Turning grille: a letter with a brass grille on top, letters glowing in the windows; notes on the right">
 </p>
 
+**[All modules by the author: Toxic's modules](https://toxicmodules.com/en.html)**
+
 ## Installation
 
 In Foundry: **Add-on Modules → Install Module**, paste the manifest URL at the bottom of the window:
